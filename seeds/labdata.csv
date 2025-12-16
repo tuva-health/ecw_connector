@@ -1,0 +1,5 @@
+ReportId,EncounterId,ItemId,result,received,status,ResultDate,collDate,collTime,resultime,ReviewedDate,ReviewedBy,ordPhyId,priority,assignedToId,deleteFlag,cancelled
+R5001,E1001,1001,7.1,1,final,2025-02-15,2025-02-15,07:45:00,08:15:00,2025-02-15,D001,D001,normal,D001,0,0
+R5002,E1002,1002,120/80,1,final,2025-02-15,2025-02-15,08:55:00,09:10:00,2025-02-15,D002,D002,normal,D002,0,0
+R5003,E1001,1003,5.4,1,final,2025-02-15,2025-02-15,08:00:00,08:45:00,2025-02-15,D001,D001,normal,D001,0,0
+R6001,E2010,1004,,1,prelim,2025-02-16,2025-02-16,14:00:00,14:30:00,,D003,D003,normal,D003,0,0

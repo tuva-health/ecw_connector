@@ -1,16 +1,17 @@
-select {% if target.type == 'fabric' %} top 0 {% else %}{% endif %}
-      cast(null as {{ dbt.type_string() }}) as location_id
-    , cast(null as {{ dbt.type_string() }}) as npi
-    , cast(null as {{ dbt.type_string() }}) as name
-    , cast(null as {{ dbt.type_string() }}) as facility_type
-    , cast(null as {{ dbt.type_string() }}) as parent_organization
-    , cast(null as {{ dbt.type_string() }}) as address
-    , cast(null as {{ dbt.type_string() }}) as city
-    , cast(null as {{ dbt.type_string() }}) as state
-    , cast(null as {{ dbt.type_string() }}) as zip_code
+select
+      cast(Id as {{ dbt.type_string() }}) as location_id
+    , cast(NPI as {{ dbt.type_string() }}) as npi
+    , cast(name as {{ dbt.type_string() }}) as name
+    , cast(PracticeType as {{ dbt.type_string() }}) as facility_type
+    , cast(PayableTo as {{ dbt.type_string() }}) as parent_organization
+    , cast(AddressLine1 as {{ dbt.type_string() }}) as address
+    , cast(City as {{ dbt.type_string() }}) as city
+    , cast(State as {{ dbt.type_string() }}) as state
+    , cast(Zip as {{ dbt.type_string() }}) as zip_code
     , cast(null as {{ dbt.type_float() }}) as latitude
     , cast(null as {{ dbt.type_float() }}) as longitude
-    , cast(null as {{ dbt.type_string() }}) as data_source
+    , cast('ecw' as {{ dbt.type_string() }}) as data_source
     , cast(null as {{ dbt.type_string() }}) as file_name
     , cast(null as {{ dbt.type_timestamp() }}) as ingest_datetime
-{% if target.type == 'fabric' %} {% else %} limit 0 {% endif %}
+from
+    {{ ref('stg_ecw__edi_facilities') }}

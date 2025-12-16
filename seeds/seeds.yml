@@ -1,0 +1,9 @@
+version: 2
+
+seeds:
+  - name: rxhub_scriptlog
+    config:
+      column_types:
+        ndccode: varchar
+        Quantity: integer
+        Duration: integer

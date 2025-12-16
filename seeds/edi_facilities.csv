@@ -1,0 +1,3 @@
+Id,name,NPI,PracticeType,BillingAddressLine1,BillingAddressLine2,BillingCity,BillingState,BillingZip,AddressLine1,AddressLine2,City,State,Zip,Tel,PayableTo,code,activeFlag
+F001,Main Clinic,NPI123,outpatient clinic,123 Billing St,,Springfield,CA,94105,123 Billing St,,Springfield,CA,94105,,,,
+F002,Westside Clinic,NPI124,outpatient clinic,456 Billing Ave,Suite 100,Westside,CA,94106,456 Billing Ave,Suite 100,Westside,CA,94106,,,,
